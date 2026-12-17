@@ -1,0 +1,469 @@
+{
+ "Gift": {
+  "titulo_original": "기프트",
+  "titulo_br": "Gift",
+  "pais": "Coreia do Sul",
+  "ano": 2026,
+  "episodios": 12,
+  "temporadas": 1,
+  "duracao": "70 min",
+  "elenco": [
+   "Kim Woo-bin",
+   "Seo Eun-soo",
+   "Cha Been",
+   "Han Si-hyun",
+   "Seo Hyun-woo"
+  ],
+  "diretor": "Kim Kyu-tae",
+  "roteirista": "Hae Ju",
+  "plataformas": [
+   "Netflix",
+   "tvN"
+  ],
+  "status": "Em exibição",
+  "classificacao": "12",
+  "poster": "/dGrbl1IeozpIZxCFyX7szPsN95s.jpg",
+  "banner": "/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83132023"
+ },
+ "Sunshine Through the Rain": {
+  "titulo_original": "今天是太阳雨",
+  "titulo_br": "Luz em Dias de Chuva",
+  "pais": "China",
+  "ano": 2026,
+  "episodios": 24,
+  "temporadas": 1,
+  "duracao": "45 min",
+  "elenco": [
+   "Yang Chaoyue",
+   "Winwin",
+   "Sun Yushu",
+   "Li Yuzhen",
+   "Zhang Simin"
+  ],
+  "diretor": "Mao Deshu",
+  "roteirista": "Shi Ye",
+  "plataformas": [
+   "Netflix",
+   "Mango TV"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/ex26ZwCJmwUkIAbSf8s0TQpTegZ.jpg",
+  "banner": "/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83112494"
+ },
+ "The Melody of Love": {
+  "titulo_original": "古乐风华录",
+  "titulo_br": "A Melodia do Amor",
+  "pais": "China",
+  "ano": 2026,
+  "episodios": 40,
+  "temporadas": 1,
+  "duracao": "45 min",
+  "elenco": [
+   "Li Yitong",
+   "Chen Xinhai",
+   "Yang Shize",
+   "Chen Zhiyan"
+  ],
+  "diretor": "Zhao Yilong",
+  "roteirista": "Miu Wenjing",
+  "plataformas": [
+   "Netflix",
+   "Tencent Video"
+  ],
+  "status": "Em exibição",
+  "classificacao": "12",
+  "poster": "/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
+  "banner": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82835068"
+ },
+ "Last Note": {
+  "titulo_original": "ラストノート",
+  "titulo_br": "A Essência do Amor",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 11,
+  "temporadas": 1,
+  "duracao": "54 min",
+  "elenco": [
+   "Yuki Uchida",
+   "Takuto Teranishi",
+   "Maki Sakai",
+   "Hinako Sakurai"
+  ],
+  "diretor": "Yuji Nakamae",
+  "roteirista": "Tomomi Matoba",
+  "plataformas": [
+   "Netflix",
+   "Fuji TV"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/2WnHysClYxI2kdKcw8Lbvrcfs4e.jpg",
+  "banner": "/2ya7hHhTC11LijJQtwckWu8XVeW.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83165007"
+ },
+ "PoliticaLupin": {
+  "titulo_original": "ポリティカルパン",
+  "titulo_br": "Lupin da Política",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "54 min",
+  "elenco": [
+   "Satomi Ishihara",
+   "Issey Takahashi",
+   "Yumi Kawai",
+   "Atsuro Watabe"
+  ],
+  "diretor": "Masaki Tanimura",
+  "roteirista": "Akiko Nogi",
+  "plataformas": [
+   "Netflix",
+   "Fuji TV"
+  ],
+  "status": "Em exibição",
+  "classificacao": "14",
+  "poster": "/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
+  "banner": "/7xTvFsxac5k3xIH0cTOkNsEDcm1.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83197046"
+ },
+ "Until the T-Shirt Dries": {
+  "titulo_original": "Tシャツが乾くまで",
+  "titulo_br": "Até a Camiseta Secar",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "44 min",
+  "elenco": [
+   "Yu Aoi",
+   "Ayumu Nakajima",
+   "Fumiya Takahashi",
+   "Kaho"
+  ],
+  "diretor": "Nobuhiro Doi",
+  "roteirista": "Miku Ubukata",
+  "plataformas": [
+   "Netflix",
+   "TBS"
+  ],
+  "status": "Finalizado",
+  "classificacao": "10",
+  "poster": "/xVZvNASRqY91hD09g1cXHpErhGX.jpg",
+  "banner": "/j9rHrq3mz0hHchk3EJksCco9LJW.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82904943"
+ },
+ "Sai": {
+  "titulo_original": "災",
+  "titulo_br": "Sai",
+  "pais": "Japão",
+  "ano": 2025,
+  "episodios": 6,
+  "temporadas": 1,
+  "duracao": "51 min",
+  "elenco": [
+   "Teruyuki Kagawa",
+   "Anne Nakamura",
+   "Pistol Takehara",
+   "Ryuhei Matsuda"
+  ],
+  "diretor": "Yutaro Seki",
+  "roteirista": "Kentaro Hirase",
+  "plataformas": [
+   "Netflix",
+   "WOWOW"
+  ],
+  "status": "Finalizado",
+  "classificacao": "16",
+  "poster": "/fhoCf1pOR3IRWHfVBHisFaA0mlg.jpg",
+  "banner": "/yhsmf7tjrKyBVciUZqVBHvnXGVO.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83129949"
+ },
+ "After the Quake": {
+  "titulo_original": "地震のあとで",
+  "titulo_br": "Depois do Terremoto",
+  "pais": "Japão",
+  "ano": 2025,
+  "episodios": 4,
+  "temporadas": 1,
+  "duracao": "45 min",
+  "elenco": [
+   "Masaki Okada",
+   "Ai Hashimoto",
+   "Erika Karata",
+   "Kana Kita"
+  ],
+  "diretor": "Tsuyoshi Inoue",
+  "roteirista": "Takamasa Oe",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "14",
+  "poster": "/yxxSqUHseRFgTmpzr06BNDcuVKD.jpg",
+  "banner": "/gnNOnXwITTEGqE1FCXCBWHUIBsO.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83087346"
+ },
+ "Life's Punchline": {
+  "titulo_original": "コントが始まる",
+  "titulo_br": "O Prelúdio do Sucesso",
+  "pais": "Japão",
+  "ano": 2021,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "54 min",
+  "elenco": [
+   "Masaki Suda",
+   "Kasumi Arimura",
+   "Taiga Nakano",
+   "Ryunosuke Kamiki",
+   "Kotone Furukawa"
+  ],
+  "diretor": "Ryuichi Inomata",
+  "roteirista": "Shigeki Kaneko",
+  "plataformas": [
+   "Netflix",
+   "NTV"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/2xp9gt2KNcRvPlfcXvA9Juf1yyo.jpg",
+  "banner": "/fPtZjN5bCFSBJDUSMSjUbXI4ZIr.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/81506767"
+ },
+ "Boogie Woogie": {
+  "titulo_original": "ブギウギ",
+  "titulo_br": "Boogie Woogie",
+  "pais": "Japão",
+  "ano": 2023,
+  "episodios": 126,
+  "temporadas": 1,
+  "duracao": "15 min",
+  "elenco": [
+   "Shuri",
+   "Toshiro Yanagiba",
+   "Asami Mizukawa",
+   "Tsuyoshi Kusanagi",
+   "Yu Aoi"
+  ],
+  "diretor": "Mitsuhiro Fukui",
+  "roteirista": "Shin Adachi",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/r6uXUeBFNvEPZEOb9Uc1bBKT4xl.jpg",
+  "banner": "/1NkBaktum3IyhTgJQ8ebaFNK03j.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82747773"
+ },
+ "Bon Appetit!": {
+  "titulo_original": "ごちそうさん",
+  "titulo_br": "Bon Appetit!",
+  "pais": "Japão",
+  "ano": 2013,
+  "episodios": 150,
+  "temporadas": 1,
+  "duracao": "15 min",
+  "elenco": [
+   "Anne Watanabe",
+   "Masahiro Higashide",
+   "Mitsuki Takahata",
+   "Yoshiko Miyazaki"
+  ],
+  "diretor": "Yoshiharu Sasaki",
+  "roteirista": "Yoshiko Morishita",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "14",
+  "poster": "/aIDbSmi14nfh2NYUny0a0siCUSo.jpg",
+  "banner": "/sMkR77Za4J4JdKZ2TDuaDYRtYm5.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82747903"
+ },
+ "Daddy Sister": {
+  "titulo_original": "とと姉ちゃん",
+  "titulo_br": "No Comando da Família",
+  "pais": "Japão",
+  "ano": 2016,
+  "episodios": 156,
+  "temporadas": 1,
+  "duracao": "15 min",
+  "elenco": [
+   "Mitsuki Takahata",
+   "Tae Kimura",
+   "Hidetoshi Nishijima",
+   "Itsuki Sagara",
+   "Hana Sugisaki"
+  ],
+  "diretor": "Taku Ohara",
+  "roteirista": "Masafumi Nishida",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/arbfcsAU908iyC9dzejKEw5SJur.jpg",
+  "banner": "/qMkH2jSiW1HSm4lkhBYhorDptPY.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82747480"
+ },
+ "Ranman": {
+  "titulo_original": "らんまん",
+  "titulo_br": "O Florescer de um Sonho",
+  "pais": "Japão",
+  "ano": 2023,
+  "episodios": 130,
+  "temporadas": 1,
+  "duracao": "15 min",
+  "elenco": [
+   "Ryunosuke Kamiki",
+   "Minami Hamabe",
+   "Ryoko Hirosue",
+   "Jun Shison"
+  ],
+  "diretor": "Yoshio Watanabe",
+  "roteirista": "Ikue Osada",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/ofPOTTpfvWkGgEdHPnDn3rDzhW7.jpg",
+  "banner": "/wAUgEgCVMDEFugjflfyBkbCFRZu.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82747640"
+ },
+ "The 13 Lords of the Shogun": {
+  "titulo_original": "鎌倉殿の13人",
+  "titulo_br": "Os 13 Senhores do Xogunato",
+  "pais": "Japão",
+  "ano": 2022,
+  "episodios": 48,
+  "temporadas": 1,
+  "duracao": "45 min",
+  "elenco": [
+   "Shun Oguri",
+   "Yui Aragaki",
+   "Masaki Suda",
+   "Eiko Koike",
+   "Rie Miyazawa"
+  ],
+  "diretor": "Hajime Suenaga",
+  "roteirista": "Koki Mitani",
+  "plataformas": [
+   "Netflix",
+   "NHK"
+  ],
+  "status": "Finalizado",
+  "classificacao": "14",
+  "poster": "/cv4Sj1Xwlsng6bEMt1A8WDgfNEx.jpg",
+  "banner": "/p802Sw2f4XRXSym3K0tcLd6akAR.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82747307"
+ },
+ "Modern Farmer": {
+  "titulo_original": "모던파머",
+  "titulo_br": "Modern Farmer",
+  "pais": "Coreia do Sul",
+  "ano": 2014,
+  "episodios": 20,
+  "temporadas": 1,
+  "duracao": "70 min",
+  "elenco": [
+   "Lee Hong-ki",
+   "Lee Ha-nee",
+   "Park Min-woo",
+   "Kwak Dong-yeon",
+   "Lee Si-eon"
+  ],
+  "diretor": "Oh Jin-seok",
+  "roteirista": "Kim Ki-ho",
+  "plataformas": [
+   "Netflix",
+   "SBS"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/nqM1kx1n8pY5cHXLN2X0V2pYDA8.jpg",
+  "banner": "/uH4HaYhGoZ3pBZxwTeGwGJ6Lc8M.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/82066733"
+ },
+ "High Society": {
+  "titulo_original": "상류사회",
+  "titulo_br": "Alta Sociedade",
+  "pais": "Coreia do Sul",
+  "ano": 2015,
+  "episodios": 16,
+  "temporadas": 1,
+  "duracao": "60 min",
+  "elenco": [
+   "Uee",
+   "Sung Joon",
+   "Park Hyung-sik",
+   "Im Ji-yeon"
+  ],
+  "diretor": "Choi Young-hoon",
+  "roteirista": "Ha Myung-hee",
+  "plataformas": [
+   "Netflix",
+   "SBS"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/qooQDYuUEcntuosvpWuhKvhDGDR.jpg",
+  "banner": "/uEAUmGtrGP57VpuzOjnnjMbAmmp.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/81999679"
+ },
+ "The Chaser": {
+  "titulo_original": "추적자",
+  "titulo_br": "The Chaser",
+  "pais": "Coreia do Sul",
+  "ano": 2012,
+  "episodios": 16,
+  "temporadas": 1,
+  "duracao": "65 min",
+  "elenco": [
+   "Son Hyun-joo",
+   "Kim Sang-joong",
+   "Go Joon-hee",
+   "Kim Sung-ryung",
+   "Ryu Seung-soo"
+  ],
+  "diretor": "Jo Nam-gook",
+  "roteirista": "Park Kyung-soo",
+  "plataformas": [
+   "Netflix",
+   "SBS"
+  ],
+  "status": "Finalizado",
+  "classificacao": "12",
+  "poster": "/wVRsdidwrpTFcbwM4JRxdBItn6w.jpg",
+  "banner": "/xQqp69Ik9bcpvW5i1vs0fYf80Yu.jpg",
+  "trailer": null,
+  "_prova_streaming": "https://www.netflix.com/br/title/83243284"
+ }
+}

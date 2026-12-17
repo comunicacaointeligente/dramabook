@@ -1,0 +1,653 @@
+[
+ {
+  "titulo": "Tigers Sniff the Rose",
+  "titulo_br": "O Tigre Fareja a Rosa",
+  "ano": 2026,
+  "sinopse": "Depois de rezar pela mãe falecida, a princesa Mu Wan Yao fica presa numa estrada de montanha e conhece Yan Shang, um estudioso brilhante de origem humilde. Ela enxerga o talento dele e o apoia na corte de Chang'an, onde Yan Shang sobe rápido graças à inteligência e à ambição. Quando o império mergulha em intrigas internas e ameaças externas, os dois unem forças e descobrem que a parceria política virou amor.",
+  "porque_assistir": "Romance histórico com inversão de papéis: a princesa é quem lidera e o marido estudioso é quem apoia, numa dinâmica rara nos dramas de época. Meng Zi Yi e Li Yun Rui têm química elogiada, e o público destacou o final completo, sem pressa. Nota 8,2 no MyDramaList e mais de 9 no Viki.",
+  "categorias": [
+   "Romance",
+   "Históricos"
+  ],
+  "tropos": [
+   "Mulher rica, homem pobre",
+   "Intriga política",
+   "Slow Burn"
+  ],
+  "temas": [
+   "Ambição",
+   "Parceria",
+   "Poder na corte"
+  ],
+  "profissoes": [
+   "Princesa",
+   "Estudioso"
+  ],
+  "avaliacao": {
+   "chatgpt": 8.0,
+   "mdl": 8.2,
+   "imdb": 7.2
+  },
+  "sensacoes": {
+   "romance": 8,
+   "quimica": 8,
+   "emocao": 7,
+   "humor": 4,
+   "beijos": 5
+  },
+  "flags": {
+   "green": 8,
+   "red": 2
+  },
+  "final": "Feliz",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "violencia",
+   "aviso": "Intrigas de corte com conspirações, alguns confrontos armados e mortes, sem cenas gráficas."
+  },
+  "perfil": {
+   "iniciante": true,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "O título original, 尚公主, significa algo como \"casar-se com a princesa\", termo usado para o homem que entrava na família imperial pelo casamento.",
+   "Exibido pela Tencent Video entre outubro e novembro de 2026, em 40 episódios.",
+   "No IMDb a série aparece com o nome brasileiro alternativo \"Princesa e Estrategista\"."
+  ],
+  "recomendacoes": [
+   "The Story of Ming Lan",
+   "Love Like the Galaxy",
+   "The Double"
+  ],
+  "adaptacao": "Romance web 尚公主",
+  "premios": [],
+  "_tmdb_id": 286171
+ },
+ {
+  "titulo": "River of No Return",
+  "titulo_br": "O Rio Sem Volta",
+  "ano": 2026,
+  "sinopse": "Na Dinastia Ming, o príncipe herdeiro Zhu Zhan Ji viaja a Nanquim para preparar a mudança da capital, mas sofre um atentado que afunda seu navio. Ao descobrir que o imperador está gravemente doente, ele tem apenas quinze dias para voltar a Pequim e assumir o trono. Ao lado de um policial, de um funcionário modesto e de uma médica que investiga a morte de uma amiga, ele atravessa o império perseguido por assassinos.",
+  "porque_assistir": "Aventura histórica em ritmo de corrida contra o relógio, baseada no romance de Ma Boyong, autor de The Longest Day in Chang'an. Cheng Yi e Lin Geng Xin lideram um quarteto cuja amizade é o coração da série, segundo as resenhas. Nota 8,7 no MyDramaList.",
+  "categorias": [
+   "Ação",
+   "Históricos",
+   "Emocionantes"
+  ],
+  "tropos": [
+   "Corrida contra o tempo",
+   "Amizade improvável",
+   "Jornada"
+  ],
+  "temas": [
+   "Lealdade",
+   "Poder",
+   "Sacrifício"
+  ],
+  "profissoes": [
+   "Príncipe",
+   "Policial",
+   "Médica",
+   "Funcionário público"
+  ],
+  "avaliacao": {
+   "chatgpt": 8.3,
+   "mdl": 8.7,
+   "imdb": 6.0
+  },
+  "sensacoes": {
+   "romance": 3,
+   "quimica": 7,
+   "emocao": 8,
+   "humor": 4,
+   "beijos": 1
+  },
+  "flags": {
+   "green": 7,
+   "red": 3
+  },
+  "final": "Agridoce",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "violencia",
+   "aviso": "Muitas lutas de espada, emboscadas e mortes ao longo da jornada."
+  },
+  "perfil": {
+   "iniciante": false,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Adaptação do romance 两京十五日 (\"Quinze dias entre duas capitais\"), de Ma Boyong.",
+   "Coprodução exibida pela CCTV e pelo iQIYI em novembro de 2026, em 26 episódios.",
+   "O personagem Yu Qian é inspirado num ministro real da Dinastia Ming, lembrado como herói nacional na China."
+  ],
+  "recomendacoes": [
+   "Joy of Life",
+   "Blossoms in Adversity"
+  ],
+  "adaptacao": "Romance 两京十五日, de Ma Boyong",
+  "premios": [],
+  "_tmdb_id": 203483
+ },
+ {
+  "titulo": "Taming the Husband",
+  "titulo_br": "A Domadora do Marido",
+  "ano": 2026,
+  "sinopse": "Jin Bao Zhu, a animada filha de um açougueiro, sonha com conforto e aceita entrar como concubina numa família rica do transporte fluvial para fugir da própria casa. O marido, Xie Yan, era um jovem prodígio que ficou incapacitado depois de um acidente e vive amargurado. O casamento começa entre brigas, mas, enfrentando juntos as armações da família, os dois aprendem a se respeitar e a se amar.",
+  "porque_assistir": "Comédia romântica de época com casal de opostos: ela é explosiva e direta, ele é orgulhoso e ferido. Dai Lu Wa e Lai Wei Ming conquistaram o público, e a série tem nota 8,2 no MyDramaList e 9,2 com mais de 9 mil avaliações no Viki. Ótima para quem gostou de Pursuit of Jade.",
+  "categorias": [
+   "Romance",
+   "Comédia",
+   "Históricos"
+  ],
+  "tropos": [
+   "Casados primeiro, apaixonados depois",
+   "Opostos se atraem",
+   "Healing"
+  ],
+  "temas": [
+   "Família",
+   "Superação",
+   "Respeito"
+  ],
+  "profissoes": [
+   "Filha de açougueiro",
+   "Herdeiro"
+  ],
+  "avaliacao": {
+   "chatgpt": 8.0,
+   "mdl": 8.2,
+   "imdb": 7.6
+  },
+  "sensacoes": {
+   "romance": 8,
+   "quimica": 8,
+   "emocao": 6,
+   "humor": 7,
+   "beijos": 5
+  },
+  "flags": {
+   "green": 8,
+   "red": 3
+  },
+  "final": "Feliz",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "leve",
+   "aviso": "Brigas do casal e intrigas familiares no início; nada gráfico."
+  },
+  "perfil": {
+   "iniciante": true,
+   "dorameiro_veterano": false
+  },
+  "dublado": false,
+  "curiosidades": [
+   "O MyDramaList publicou uma comparação entre esta série e Pursuit of Jade, pois as duas têm filha de açougueiro e protagonista ferido.",
+   "Exibida pela Hunan TV e pela Mango TV a partir de 18/11/2026; no Viki a série aparece dividida em 34 partes.",
+   "O título original, 宝珠, é o nome da protagonista e significa \"pérola preciosa\"."
+  ],
+  "recomendacoes": [
+   "Pursuit of Jade",
+   "The Story of Ming Lan",
+   "The Prisoner of Beauty"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 318349
+ },
+ {
+  "titulo": "The Story Untold",
+  "titulo_br": "A História Não Contada",
+  "ano": 2026,
+  "sinopse": "Yang Zhao é uma restauradora de relíquias culturais que carrega feridas profundas da infância e vive fechada para o mundo. Ela se envolve com Chen Ming Sheng, policial infiltrado num cartel de drogas, que desaparece quando a missão dá errado. Seis meses depois, ela o reencontra por acaso em outra cidade, agora um taxista discreto que perdeu uma perna, e uma viagem juntos ameaça expor o segredo dele.",
+  "porque_assistir": "Romance adulto e melancólico misturado a suspense policial, com Huang Xuan e Gina Jin em atuações elogiadas e participação de Shawn Yue e Aarif Rahman. Tem nota 8,3 no MyDramaList e 8,8 no IMDb. Para quem gosta de histórias maduras de sacrifício, mas prepare o coração.",
+  "categorias": [
+   "Romance",
+   "Investigação",
+   "Emocionantes"
+  ],
+  "tropos": [
+   "Slow Burn",
+   "Reencontro",
+   "Policial infiltrado"
+  ],
+  "temas": [
+   "Sacrifício",
+   "Dever",
+   "Feridas do passado"
+  ],
+  "profissoes": [
+   "Restauradora",
+   "Policial",
+   "Taxista"
+  ],
+  "avaliacao": {
+   "chatgpt": 8.1,
+   "mdl": 8.3,
+   "imdb": 8.8
+  },
+  "sensacoes": {
+   "romance": 7,
+   "quimica": 8,
+   "emocao": 9,
+   "humor": 2,
+   "beijos": 5
+  },
+  "flags": {
+   "green": 7,
+   "red": 3
+  },
+  "final": "Triste",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "intenso",
+   "aviso": "Tráfico de drogas, violência e um desfecho trágico que sugere suicídio."
+  },
+  "perfil": {
+   "iniciante": false,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Exibida pela Youku entre 26/11 e 08/12/2026, em 21 episódios.",
+   "O título original, 不为人知的故事, quer dizer \"a história que ninguém conhece\", e o sentido só se revela no último episódio, segundo as resenhas.",
+   "O elenco reúne o chinês Huang Xuan com os astros de Hong Kong Shawn Yue e Aarif Rahman."
+  ],
+  "recomendacoes": [
+   "Light the Night",
+   "Silent Truth"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 292044
+ },
+ {
+  "titulo": "Live Forever",
+  "titulo_br": "O Pacto da Eternidade",
+  "ano": 2026,
+  "sinopse": "Há três mil anos, a princesa Song Yi Qiu e o guarda real Ning Chang Yue receberam a imortalidade de um espírito comovido pelo amor dos dois. Atravessaram dinastias como o único porto seguro um do outro, até se afastarem. No mundo moderno, um pacto os obriga a se reencontrar, e eles precisam descobrir o que a eternidade ainda significa enquanto um laço antigo e mal resolvido volta à tona.",
+  "porque_assistir": "Fantasia romântica curta, com episódios de 20 minutos, que alterna passado e presente para revelar aos poucos a história do casal. Alen Fang e Chloe Xie formam o par principal, e as resenhas elogiam a trilha sonora e a narrativa não linear. Boa escolha para maratonar num fim de semana.",
+  "categorias": [
+   "Romance",
+   "Fantasia"
+  ],
+  "tropos": [
+   "Second Chance",
+   "Imortais",
+   "Reencarnação",
+   "Triângulo amoroso"
+  ],
+  "temas": [
+   "Eternidade",
+   "Perdão",
+   "Tempo"
+  ],
+  "profissoes": [
+   "Princesa",
+   "Guarda real"
+  ],
+  "avaliacao": {
+   "chatgpt": 7.4,
+   "mdl": 7.5,
+   "imdb": null
+  },
+  "sensacoes": {
+   "romance": 8,
+   "quimica": 7,
+   "emocao": 7,
+   "humor": 4,
+   "beijos": 5
+  },
+  "flags": {
+   "green": 7,
+   "red": 3
+  },
+  "final": "Agridoce",
+  "triangulo_amoroso": true,
+  "conteudo": {
+   "nivel": "leve",
+   "aviso": "Fala de morte e perdas ao longo dos séculos, sem cenas violentas fortes."
+  },
+  "perfil": {
+   "iniciante": true,
+   "dorameiro_veterano": false
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Produção da Bilibili com 20 episódios de cerca de 20 minutos cada.",
+   "A história alterna três mil anos de linhas do tempo, da China antiga ao presente."
+  ],
+  "recomendacoes": [
+   "Eternal Love",
+   "Till the End of the Moon",
+   "Love Between Fairy and Devil"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 318884
+ },
+ {
+  "titulo": "Welcome back, First love.",
+  "titulo_br": "Bem-vindo de volta, primeiro amor.",
+  "ano": 2026,
+  "sinopse": "Shiori Yamane é uma funcionária de escritório que leva uma vida tranquila e previsível. Convidada para a reunião de ex-alunos do ensino médio, ela se sente deslocada e pensa em ir embora cedo, até reencontrar Ryosuke Taguchi, o garoto mais encrenqueiro da escola, agora completamente mudado. O reencontro reabre sentimentos e inseguranças que os dois deixaram para trás na adolescência.",
+  "porque_assistir": "Romance de segunda chance delicado e curto, com 8 episódios de cerca de 25 minutos, protagonizado por Meari Hayashi e Higuchi Kouhei. As resenhas destacam a ternura do casal e o tema da amizade, embora avisem que o ritmo é bem lento. Nota 7,5 no MyDramaList e 7,6 no IMDb.",
+  "categorias": [
+   "Romance"
+  ],
+  "tropos": [
+   "Second Chance",
+   "Primeiro amor",
+   "Reencontro",
+   "Slow Burn"
+  ],
+  "temas": [
+   "Amizade",
+   "Recomeço",
+   "Insegurança"
+  ],
+  "profissoes": [
+   "Funcionária de escritório"
+  ],
+  "avaliacao": {
+   "chatgpt": 7.4,
+   "mdl": 7.5,
+   "imdb": 7.6
+  },
+  "sensacoes": {
+   "romance": 8,
+   "quimica": 7,
+   "emocao": 6,
+   "humor": 3,
+   "beijos": 4
+  },
+  "flags": {
+   "green": 8,
+   "red": 2
+  },
+  "final": "Feliz",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "leve",
+   "aviso": "Romance tranquilo, sem violência; há lembranças tristes da adolescência dos protagonistas."
+  },
+  "perfil": {
+   "iniciante": true,
+   "dorameiro_veterano": false
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Adaptado de um mangá publicado na internet.",
+   "Ishibashi Yuho assina a direção e o roteiro da série.",
+   "Exibido pela MBS e pela TVK entre outubro e novembro de 2026."
+  ],
+  "recomendacoes": [
+   "First Love",
+   "Silent"
+  ],
+  "adaptacao": "Mangá web おかえり、初恋。",
+  "premios": [],
+  "_tmdb_id": 334323
+ },
+ {
+  "titulo": "Iroha's Love Runs Across Eras",
+  "titulo_br": "O Amor de Iroha Através do Tempo",
+  "ano": 2026,
+  "sinopse": "Iroha é filha de uma família de entregadores no período Edo, apaixonada por aprender e por ensinar crianças, mas limitada pelo gênero e pela posição social. Misteriosamente, ela acorda no corpo de Iroha Nashiki, uma professora do ensino fundamental nos dias de hoje que perdeu a confiança e se afastou do trabalho. Empolgada por realizar o sonho de ensinar, a Iroha do passado precisa lidar com a vida, os problemas e os afetos da outra.",
+  "porque_assistir": "Comédia romântica com fantasia de troca de épocas, em que Mone Kamishiraishi interpreta as duas Irohas. Produção da TBS com Mukai Koji no elenco, leve e cheia de choque cultural entre o Japão antigo e o moderno. Boa pedida para quem quer algo divertido e afetuoso.",
+  "categorias": [
+   "Romance",
+   "Comédia",
+   "Fantasia"
+  ],
+  "tropos": [
+   "Troca de corpos",
+   "Viagem no tempo",
+   "Peixe fora d'água"
+  ],
+  "temas": [
+   "Educação",
+   "Autoconfiança",
+   "Liberdade feminina"
+  ],
+  "profissoes": [
+   "Professora"
+  ],
+  "avaliacao": {
+   "chatgpt": 7.5,
+   "mdl": 7.5,
+   "imdb": null
+  },
+  "sensacoes": {
+   "romance": 6,
+   "quimica": 6,
+   "emocao": 6,
+   "humor": 7,
+   "beijos": 3
+  },
+  "flags": {
+   "green": 8,
+   "red": 2
+  },
+  "final": "Aberto",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "leve",
+   "aviso": "Comédia leve, sem violência nem cenas fortes."
+  },
+  "perfil": {
+   "iniciante": true,
+   "dorameiro_veterano": false
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Mone Kamishiraishi faz as duas protagonistas: a Iroha do período Edo e a professora Iroha da era Reiwa.",
+   "Série do horário de terça-feira da TBS, com 10 episódios de quase uma hora.",
+   "O roteiro é de Osada Ikue."
+  ],
+  "recomendacoes": [
+   "Unnatural",
+   "Midnight Diner: Tokyo Stories"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 334678
+ },
+ {
+  "titulo": "LOST10",
+  "titulo_br": "LOST10",
+  "ano": 2026,
+  "sinopse": "Uma trilha na natureza selvagem de Hokkaido termina com várias mortes, e a tragédia, apelidada de Incidente de Shikabadake, é registrada como acidente. O detetive Eto Ogoma não se convence e decide investigar por conta própria, ao lado de Tsukasa Nao, um investigador de seguros autônomo com interesses próprios. Juntos, eles interrogam a guia do grupo e os sobreviventes, e cada depoimento revela uma nova camada de mentiras.",
+  "porque_assistir": "Suspense policial da TBS que junta dois astros de peso, Ryusei Yokohama e Shun Oguri, numa dupla de investigadores que não confia um no outro. A direção tem Tsukahara Ayuko, de Unnatural. Nota 7,8 no MyDramaList e 7,2 no IMDb.",
+  "categorias": [
+   "Investigação",
+   "Psicologia"
+  ],
+  "tropos": [
+   "Dupla improvável",
+   "Mistério de assassinato",
+   "Conspiração"
+  ],
+  "temas": [
+   "Verdade",
+   "Culpa",
+   "Traição"
+  ],
+  "profissoes": [
+   "Detetive",
+   "Investigador de seguros",
+   "Guia de montanha"
+  ],
+  "avaliacao": {
+   "chatgpt": 7.8,
+   "mdl": 7.8,
+   "imdb": 7.2
+  },
+  "sensacoes": {
+   "romance": 1,
+   "quimica": 7,
+   "emocao": 7,
+   "humor": 2,
+   "beijos": 0
+  },
+  "flags": {
+   "green": 6,
+   "red": 4
+  },
+  "final": "Aberto",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "violencia",
+   "aviso": "Investigação de várias mortes, com assassinatos e cenas de tensão."
+  },
+  "perfil": {
+   "iniciante": false,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "A diretora Tsukahara Ayuko também dirigiu Unnatural e MIU404.",
+   "O roteiro é de Okudera Satoko, conhecida pelos roteiros das animações A Garota que Conquistou o Tempo e Summer Wars.",
+   "Exibida pela TBS às sextas-feiras, de outubro a dezembro de 2026."
+  ],
+  "recomendacoes": [
+   "Unnatural",
+   "Alice in Borderland"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 329490
+ },
+ {
+  "titulo": "SQUALL",
+  "titulo_br": "SQUALL",
+  "ano": 2026,
+  "sinopse": "Sakura Kashiwagi se muda para Singapura com o noivo, Eita, e começa a trabalhar num parque de vida selvagem, esperando recomeçar a vida. Durante uma tempestade repentina, ela conhece Lun, um pintor local misterioso, e o encontro começa a revelar verdades sobre o passado dela. Marcada por um acidente que apagou quatro anos de memórias, Sakura fica dividida entre o futuro com o noivo e os ecos de um amor esquecido.",
+  "porque_assistir": "Romance melancólico gravado em Singapura, coprodução entre Japão e Singapura com episódios curtos de 30 minutos. A premissa de amnésia ganha frescor com o cenário tropical e o trio formado por Riko, Kaname Yoshizawa e o singapuriano Glenn Yong. Recepção dividida no MyDramaList (6,5), indicado para quem gosta de dramas contemplativos.",
+  "categorias": [
+   "Romance",
+   "Emocionantes"
+  ],
+  "tropos": [
+   "Amnésia",
+   "Triângulo amoroso",
+   "Amor do passado"
+  ],
+  "temas": [
+   "Memória",
+   "Recomeço",
+   "Escolhas"
+  ],
+  "profissoes": [
+   "Guia de turismo",
+   "Pintor"
+  ],
+  "avaliacao": {
+   "chatgpt": 6.6,
+   "mdl": 6.5,
+   "imdb": null
+  },
+  "sensacoes": {
+   "romance": 7,
+   "quimica": 6,
+   "emocao": 7,
+   "humor": 2,
+   "beijos": 4
+  },
+  "flags": {
+   "green": 6,
+   "red": 4
+  },
+  "final": "Aberto",
+  "triangulo_amoroso": true,
+  "conteudo": {
+   "nivel": "leve",
+   "aviso": "Drama romântico sem violência, com referências a um acidente grave no passado."
+  },
+  "perfil": {
+   "iniciante": false,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "Coprodução entre Japão e Singapura, filmada em Singapura.",
+   "Glenn Yong, que vive o pintor Lun, é um ator de Singapura.",
+   "Tem 9 episódios de cerca de 30 minutos."
+  ],
+  "recomendacoes": [
+   "First Love",
+   "Silent"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 334321
+ },
+ {
+  "titulo": "One for All, All for Murder",
+  "titulo_br": "Um por todos, todos pelo assassinato",
+  "ano": 2026,
+  "sinopse": "Seis desconhecidos se inscrevem num treinamento da Lions Book Network, um grupo fraudulento de marketing multinível, mas não estão atrás de emprego. Reunidos por uma figura misteriosa chamada X, um trabalhador de meio período, um detetive, uma secretária, uma universitária, um programador e um executivo têm o mesmo objetivo: matar o presidente da empresa, que arruinou a vida de quem eles amam. O plano parece perfeito, até que a desconfiança começa a crescer entre eles.",
+  "porque_assistir": "Suspense de vingança em episódios curtos, com premissa afiada sobre golpes de pirâmide. Marca o primeiro papel principal de Nishiyama Tomoki, do grupo TAGRIGHT, ao lado de Renn Kiriyama. Ainda em exibição, ideal para acompanhar semana a semana.",
+  "categorias": [
+   "Investigação",
+   "Psicologia"
+  ],
+  "tropos": [
+   "Vingança",
+   "Plano coletivo",
+   "Mistério"
+  ],
+  "temas": [
+   "Justiça",
+   "Fraude",
+   "Desconfiança"
+  ],
+  "profissoes": [
+   "Detetive",
+   "Secretária",
+   "Programador",
+   "Executivo"
+  ],
+  "avaliacao": {
+   "chatgpt": 7.0,
+   "mdl": null,
+   "imdb": null
+  },
+  "sensacoes": {
+   "romance": 1,
+   "quimica": 5,
+   "emocao": 6,
+   "humor": 3,
+   "beijos": 0
+  },
+  "flags": {
+   "green": 5,
+   "red": 5
+  },
+  "final": "Aberto",
+  "triangulo_amoroso": false,
+  "conteudo": {
+   "nivel": "violencia",
+   "aviso": "Trama de assassinato planejado, com mortes e tensão constante."
+  },
+  "perfil": {
+   "iniciante": false,
+   "dorameiro_veterano": true
+  },
+  "dublado": false,
+  "curiosidades": [
+   "É o primeiro papel principal em drama de Nishiyama Tomoki, integrante do grupo TAGRIGHT.",
+   "O roteiro é de Shimizu Masashi.",
+   "Estreou em 04/12/2026 na MBS e na TVK, com episódios de cerca de 30 minutos."
+  ],
+  "recomendacoes": [
+   "Alice in Borderland",
+   "Unnatural"
+  ],
+  "adaptacao": null,
+  "premios": [],
+  "_tmdb_id": 344217
+ }
+]

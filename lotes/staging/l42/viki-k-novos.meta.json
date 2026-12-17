@@ -1,0 +1,86 @@
+{
+ "Crash 2": {
+  "titulo_original": "크래시2 : 분노의 도로",
+  "titulo_br": "Crash 2",
+  "pais": "Coreia do Sul",
+  "ano": 2026,
+  "episodios": 12,
+  "temporadas": 1,
+  "duracao": "60 min",
+  "elenco": [
+   "Lee Min Ki",
+   "Kwak Sun Young",
+   "Heo Sung Tae",
+   "Lee Ho Chul",
+   "Choi Moon Hee"
+  ],
+  "diretor": "Park Joon Woo",
+  "roteirista": null,
+  "plataformas": [
+   "Viki",
+   "ENA"
+  ],
+  "status": "Em exibição",
+  "classificacao": null,
+  "poster": "/zIsNHWp7ZUtdcUNChZXGii9wg1g.jpg",
+  "banner": "",
+  "trailer": null,
+  "_prova_streaming": "https://www.viki.com/tv/41539c-crash-2"
+ },
+ "Good Partner 2": {
+  "titulo_original": "굿파트너2",
+  "titulo_br": "A Parceira Ideal 2",
+  "pais": "Coreia do Sul",
+  "ano": 2026,
+  "episodios": 16,
+  "temporadas": 1,
+  "duracao": "70 min",
+  "elenco": [
+   "Jang Na Ra",
+   "Kim Hye Yoon",
+   "Park Hae Jin",
+   "P.O",
+   "Ji Seung Hyun"
+  ],
+  "diretor": null,
+  "roteirista": "Choi Yoo Na",
+  "plataformas": [
+   "Viki",
+   "SBS"
+  ],
+  "status": "Em exibição",
+  "classificacao": null,
+  "poster": "/i7OG2FXOWidq6xQxdC9mxPotvlj.jpg",
+  "banner": "",
+  "trailer": null,
+  "_prova_streaming": "https://www.viki.com/tv/41620c-good-partner-2"
+ },
+ "The Substitute": {
+  "titulo_original": "대리수능",
+  "titulo_br": "O Substituto",
+  "pais": "Coreia do Sul",
+  "ano": 2026,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "60 min",
+  "elenco": [
+   "Cha Kang Yoon",
+   "Bae Hyun Sung",
+   "Park Yoon Ho",
+   "Uhm Ji Won",
+   "Park Hyuk Kwon"
+  ],
+  "diretor": "Park So Yeon",
+  "roteirista": null,
+  "plataformas": [
+   "Viki",
+   "TVING"
+  ],
+  "status": "Em exibição",
+  "classificacao": null,
+  "poster": "/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+  "banner": "/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+  "trailer": "https://www.youtube.com/watch?v=IF6Ir678Fv4",
+  "_prova_streaming": "https://www.viki.com/tv/41701c-the-substitute"
+ }
+}
