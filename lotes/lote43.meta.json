@@ -1,0 +1,159 @@
+{
+ "on-your-ground": {
+  "titulo_original": "너의 그라운드",
+  "titulo_br": "Segunda Chance em Campo",
+  "pais": "Coreia do Sul",
+  "ano": 2026,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "70 min",
+  "elenco": [
+   "Han Hyo-joo",
+   "Gong Myoung",
+   "Sung Joon",
+   "Kim Shin-rock",
+   "Jo Han-chul"
+  ],
+  "diretor": "Lee Sang-yeob",
+  "roteirista": null,
+  "plataformas": [
+   "Viki",
+   "MBC"
+  ],
+  "status": "Em exibição",
+  "classificacao": "14",
+  "poster": "/t9CCFCUNIQPyjlXDP0D4QqCbceX.jpg",
+  "banner": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+  "trailer": "https://www.youtube.com/watch?v=j4UIYHK-F28"
+ },
+ "gravity-of-her": {
+  "titulo_original": "她的引力",
+  "titulo_br": "A Gravidade Dela",
+  "pais": "China",
+  "ano": 2026,
+  "episodios": 28,
+  "temporadas": 1,
+  "duracao": "19 min",
+  "elenco": [
+   "Qi Yandi",
+   "Fan Zhixin",
+   "Fang Xiaodong",
+   "Yuan Wenkang"
+  ],
+  "diretor": "Li Hengjian",
+  "roteirista": null,
+  "plataformas": [
+   "Viki",
+   "Mango TV"
+  ],
+  "status": "Em exibição",
+  "classificacao": "14",
+  "poster": "/mxW8VzK9L59uMemfutW3Y05eH1p.jpg",
+  "banner": "/fySGOcVXKpyNeAqlW1qHakbeNms.jpg",
+  "trailer": null
+ },
+ "the-yakuza-boss-s-beloved-2": {
+  "titulo_original": "極道上司に愛されたら2",
+  "titulo_br": "A Amada do Chefe da Yakuza 2",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 8,
+  "temporadas": 1,
+  "duracao": "24 min",
+  "elenco": [
+   "Shota Totsuka",
+   "Ayaka Konno"
+  ],
+  "diretor": null,
+  "roteirista": null,
+  "plataformas": [
+   "Viki",
+   "MBS"
+  ],
+  "status": "Em exibição",
+  "classificacao": "14",
+  "poster": "/wKbJOSxDCyHCLt2ujpKRppDlF86.jpg",
+  "banner": "/k78JjLMf8aVU0wXEPsl4eZw8pwm.jpg",
+  "trailer": null
+ },
+ "quiztopia": {
+  "titulo_original": "国民クイズ",
+  "titulo_br": "Quiztopia",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 8,
+  "temporadas": 1,
+  "duracao": "42 min",
+  "elenco": [
+   "Takayuki Yamada",
+   "Riko Ishida",
+   "Kana Kurashina",
+   "Koji Seto",
+   "Eiko Koike"
+  ],
+  "diretor": "Teruyuki Yoshida",
+  "roteirista": "Magy",
+  "plataformas": [
+   "Netflix"
+  ],
+  "status": "Finalizado",
+  "classificacao": "16",
+  "poster": "/xjjDfJRWNZ4hnohXrhqw8fmPxmX.jpg",
+  "banner": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+  "trailer": "https://www.youtube.com/watch?v=QvcWAcZcECk"
+ },
+ "shadows-of-the-ten-ninja": {
+  "titulo_original": "真田十勇士 SHADOWS OF THE TEN NINJA",
+  "titulo_br": "Os Dez Bravos de Sanada",
+  "pais": "Japão",
+  "ano": 2026,
+  "episodios": 7,
+  "temporadas": 1,
+  "duracao": "46 min",
+  "elenco": [
+   "Hikaru Iwamoto",
+   "Taishi Nakagawa",
+   "Masanobu Ando",
+   "Rikka Ihara",
+   "Kairi Jo"
+  ],
+  "diretor": "Masaki Nishiura, Shoichi Hosaka",
+  "roteirista": "Yoshimitsu Sawamoto",
+  "plataformas": [
+   "Netflix",
+   "TV Asahi"
+  ],
+  "status": "Finalizado",
+  "classificacao": "14",
+  "poster": "/kLwkV3rAHRjcYbPoxSJFL4N5NRw.jpg",
+  "banner": "/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
+  "trailer": null
+ },
+ "love-with-a-case": {
+  "titulo_original": "初恋の悪魔",
+  "titulo_br": "Equipe de Investigação",
+  "pais": "Japão",
+  "ano": 2022,
+  "episodios": 10,
+  "temporadas": 1,
+  "duracao": "46 min",
+  "elenco": [
+   "Kento Hayashi",
+   "Taiga Nakano",
+   "Mayu Matsuoka",
+   "Tasuku Emoto",
+   "Yui Sakuma"
+  ],
+  "diretor": "Nobuo Mizuta, Renpei Tsukamoto",
+  "roteirista": "Yuji Sakamoto",
+  "plataformas": [
+   "Netflix",
+   "NTV"
+  ],
+  "status": "Finalizado",
+  "classificacao": "14",
+  "poster": "/aKQ9M6BaTxkbxle6qcWZ66Ngv2o.jpg",
+  "banner": "/dLSWlkTuogN9FB8CTq0Ld4ygDTr.jpg",
+  "trailer": null
+ }
+}

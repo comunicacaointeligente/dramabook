@@ -96656,5 +96656,545 @@
       "sky-castle",
       "pyramid-game"
     ]
+  },
+  {
+    "id": "on-your-ground",
+    "titulo": "On Your Ground",
+    "titulo_original": "너의 그라운드",
+    "titulo_br": "Segunda Chance em Campo",
+    "tipo": "K-Drama",
+    "pais": "Coreia do Sul",
+    "ano": 2026,
+    "episodios": 10,
+    "temporadas": 1,
+    "duracao": "70 min",
+    "status": "Em exibição",
+    "classificacao": "14",
+    "final": "Aberto",
+    "plataformas": [
+      "Viki",
+      "MBC"
+    ],
+    "dublado": false,
+    "categorias": [
+      "Romance",
+      "Emocionantes"
+    ],
+    "tropos": [
+      "Second Chance",
+      "Primeiro amor",
+      "Healing"
+    ],
+    "temas": [
+      "Esporte",
+      "Luto",
+      "Recomeço"
+    ],
+    "profissoes": [
+      "Atleta",
+      "Agente esportiva",
+      "Advogada"
+    ],
+    "elenco": [
+      "Han Hyo-joo",
+      "Gong Myoung",
+      "Sung Joon",
+      "Kim Shin-rock",
+      "Jo Han-chul"
+    ],
+    "diretor": "Lee Sang-yeob",
+    "roteirista": "",
+    "adaptacao": "Filme Jerry Maguire: A Grande Virada (1996)",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 7.8,
+      "mdl": null,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 8,
+      "quimica": 7,
+      "emocao": 7,
+      "humor": 5,
+      "beijos": 4
+    },
+    "flags": {
+      "green": 8,
+      "red": 2
+    },
+    "triangulo_amoroso": true,
+    "perfil": {
+      "iniciante": true,
+      "dorameiro_veterano": false
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+    "poster": "/t9CCFCUNIQPyjlXDP0D4QqCbceX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=j4UIYHK-F28",
+    "sinopse": "Kang Hae Hwan era a grande promessa do beisebol coreano até perder o melhor amigo num acidente e não conseguir mais voltar ao montinho. Seo Hee Seung, advogada competitiva que não entende nada do esporte, precisa contratar um craque para a agência esportiva onde foi trabalhar. O alvo dela é justamente Hae Hwan, seu primeiro amor dos tempos de escola.",
+    "porque_assistir": "Han Hyo-joo e Gong Myoung formam o casal deste romance, com o esporte e a superação do luto como pano de fundo. É inspirado no filme Jerry Maguire e estreou no Viki no mesmo dia da Coreia, em 25 de dezembro.",
+    "curiosidades": [
+      "É baseada no filme americano Jerry Maguire: A Grande Virada, de 1996.",
+      "São 10 episódios, exibidos às sextas e aos sábados pela MBC até 23 de janeiro de 2027.",
+      "No Viki, o título oficial em português é Segunda Chance em Campo."
+    ],
+    "conteudo": {
+      "nivel": "leve",
+      "aviso": "A história parte da morte de um amigo em acidente e mostra o luto do protagonista."
+    },
+    "recomendacoes": [
+      "hot-stove-league",
+      "gift",
+      "record-of-youth"
+    ]
+  },
+  {
+    "id": "gravity-of-her",
+    "titulo": "Gravity of Her",
+    "titulo_original": "她的引力",
+    "titulo_br": "A Gravidade Dela",
+    "tipo": "C-Drama",
+    "pais": "China",
+    "ano": 2026,
+    "episodios": 28,
+    "temporadas": 1,
+    "duracao": "19 min",
+    "status": "Em exibição",
+    "classificacao": "14",
+    "final": "Aberto",
+    "plataformas": [
+      "Viki",
+      "Mango TV"
+    ],
+    "dublado": false,
+    "categorias": [
+      "Romance",
+      "Comédia"
+    ],
+    "tropos": [
+      "Second Chance",
+      "Ex-namorados"
+    ],
+    "temas": [
+      "Trabalho",
+      "Autoconhecimento"
+    ],
+    "profissoes": [
+      "Produtora de jogos"
+    ],
+    "elenco": [
+      "Qi Yandi",
+      "Fan Zhixin",
+      "Fang Xiaodong",
+      "Yuan Wenkang"
+    ],
+    "diretor": "Li Hengjian",
+    "roteirista": "",
+    "adaptacao": "",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 7.2,
+      "mdl": 7.7,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 7,
+      "quimica": 7,
+      "emocao": 4,
+      "humor": 7,
+      "beijos": 5
+    },
+    "flags": {
+      "green": 6,
+      "red": 3
+    },
+    "triangulo_amoroso": true,
+    "perfil": {
+      "iniciante": true,
+      "dorameiro_veterano": false
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/fySGOcVXKpyNeAqlW1qHakbeNms.jpg",
+    "poster": "/mxW8VzK9L59uMemfutW3Y05eH1p.jpg",
+    "trailer": "",
+    "sinopse": "Mo Qi Qi cria jogos de simulação de namoro e tem uma regra: nunca volta para um ex. Numa noite de bebedeira, ela junta por engano sete ex-namorados no mesmo grupo de mensagens e pergunta se querem reatar. No meio da confusão, reaparece Su Wen Xiang, o ex de quem ela não consegue ficar longe.",
+    "porque_assistir": "É uma comédia romântica curtinha, com episódios de menos de 20 minutos, boa para ver no intervalo. A premissa do grupo de ex-namorados rende situações engraçadas, e o público do Viki deu nota 8,5 na primeira semana.",
+    "curiosidades": [
+      "Estreou em 21 de dezembro de 2026 na Mango TV e no Viki, com episódios diários.",
+      "São 28 episódios curtos, de cerca de 19 minutos.",
+      "A protagonista trabalha justamente criando jogos de namoro."
+    ],
+    "conteudo": {
+      "nivel": "leve",
+      "aviso": "Comédia romântica com bebedeira e conversas sobre namoros passados."
+    },
+    "recomendacoes": [
+      "the-first-frost",
+      "only-for-love",
+      "shine-on-me"
+    ]
+  },
+  {
+    "id": "the-yakuza-boss-s-beloved-2",
+    "titulo": "The Yakuza Boss's Beloved 2",
+    "titulo_original": "極道上司に愛されたら2",
+    "titulo_br": "A Amada do Chefe da Yakuza 2",
+    "tipo": "J-Drama",
+    "pais": "Japão",
+    "ano": 2026,
+    "episodios": 8,
+    "temporadas": 1,
+    "duracao": "24 min",
+    "status": "Em exibição",
+    "classificacao": "14",
+    "final": "Aberto",
+    "plataformas": [
+      "Viki",
+      "MBS"
+    ],
+    "dublado": true,
+    "categorias": [
+      "Romance"
+    ],
+    "tropos": [
+      "Romance de escritório",
+      "Namoro secreto",
+      "Chefe e funcionária"
+    ],
+    "temas": [
+      "Casamento",
+      "Máfia",
+      "Trabalho"
+    ],
+    "profissoes": [
+      "Gerente",
+      "Funcionária de escritório"
+    ],
+    "elenco": [
+      "Shota Totsuka",
+      "Ayaka Konno"
+    ],
+    "diretor": "",
+    "roteirista": "",
+    "adaptacao": "Mangá Gokudo Joshi ni Aisaretara, de Nao Mashimo",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 7.2,
+      "mdl": 7.6,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 8,
+      "quimica": 7,
+      "emocao": 5,
+      "humor": 4,
+      "beijos": 6
+    },
+    "flags": {
+      "green": 6,
+      "red": 4
+    },
+    "triangulo_amoroso": false,
+    "perfil": {
+      "iniciante": true,
+      "dorameiro_veterano": false
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/k78JjLMf8aVU0wXEPsl4eZw8pwm.jpg",
+    "poster": "/wKbJOSxDCyHCLt2ujpKRppDlF86.jpg",
+    "trailer": "",
+    "sinopse": "Um ano depois, Makoto e Ren Odagiri dividem a mesma casa e escondem o namoro dos colegas de escritório. O casamento de um colega faz Makoto pensar no próprio futuro, bem quando alguém descobre o segredo dos dois. Ao mesmo tempo, ataques ao grupo Fudokai trazem de volta o lado perigoso da vida de Ren.",
+    "porque_assistir": "Os episódios de 24 minutos equilibram romance de escritório e uma pitada de perigo, com um protagonista frio no trabalho e doce em casa. Tem dublagem em português no Viki.",
+    "curiosidades": [
+      "É a segunda temporada da série de 2025; vale começar pela primeira.",
+      "Adapta o mangá de Nao Mashimo, com arte de R.",
+      "Shota Totsuka, o protagonista, é integrante do grupo japonês A.B.C-Z.",
+      "No Viki, os episódios têm áudio em português do Brasil."
+    ],
+    "conteudo": {
+      "nivel": "violencia",
+      "aviso": "Mostra ataques entre grupos da máfia japonesa, em meio a um romance adulto."
+    },
+    "recomendacoes": [
+      "what-a-boss-wants",
+      "what-s-wrong-with-secretary-kim",
+      "vincenzo"
+    ]
+  },
+  {
+    "id": "quiztopia",
+    "titulo": "Quiztopia",
+    "titulo_original": "国民クイズ",
+    "titulo_br": "Quiztopia",
+    "tipo": "J-Drama",
+    "pais": "Japão",
+    "ano": 2026,
+    "episodios": 8,
+    "temporadas": 1,
+    "duracao": "42 min",
+    "status": "Finalizado",
+    "classificacao": "16",
+    "final": "Aberto",
+    "plataformas": [
+      "Netflix"
+    ],
+    "dublado": true,
+    "categorias": [
+      "Investigação",
+      "Emocionantes"
+    ],
+    "tropos": [
+      "Jogo de sobrevivência",
+      "Vingança",
+      "Distopia"
+    ],
+    "temas": [
+      "Política",
+      "Televisão",
+      "Segredos do passado"
+    ],
+    "profissoes": [
+      "Apresentador de TV"
+    ],
+    "elenco": [
+      "Takayuki Yamada",
+      "Riko Ishida",
+      "Kana Kurashina",
+      "Koji Seto",
+      "Eiko Koike"
+    ],
+    "diretor": "Teruyuki Yoshida",
+    "roteirista": "Magy",
+    "adaptacao": "Mangá Kokumin Quiz, de Reiichi Sugimoto e Shinkichi Kato",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 6.7,
+      "mdl": 6.7,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 0,
+      "quimica": 3,
+      "emocao": 6,
+      "humor": 4,
+      "beijos": 0
+    },
+    "flags": {
+      "green": 4,
+      "red": 6
+    },
+    "triangulo_amoroso": false,
+    "perfil": {
+      "iniciante": false,
+      "dorameiro_veterano": true
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+    "poster": "/xjjDfJRWNZ4hnohXrhqw8fmPxmX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=QvcWAcZcECk",
+    "sinopse": "Num Japão alternativo, um programa de perguntas e respostas virou o poder máximo do país: quem vence realiza qualquer desejo, quem perde vai para o trabalho forçado. A jovem Mari entra no torneio de dez anos para se vingar do apresentador KK, o homem mais famoso da TV. Aos poucos, ela descobre que a história dele é mais complicada do que parecia.",
+    "porque_assistir": "Takayuki Yamada segura a série como um apresentador carismático e ambíguo, numa sátira à televisão e ao poder. São 8 episódios já completos e dublados na Netflix, para quem gosta de jogos mortais com crítica social. A recepção foi dividida.",
+    "curiosidades": [
+      "Adapta o mangá Kokumin Quiz, de Reiichi Sugimoto e Shinkichi Kato, publicado nos anos 1990.",
+      "O diretor Teruyuki Yoshida também comandou Os 13 Senhores do Xogunato.",
+      "A temporada completa chegou à Netflix em 17 de dezembro de 2026."
+    ],
+    "conteudo": {
+      "nivel": "violencia",
+      "aviso": "Distopia com castigos cruéis, atentados e tensão política; indicada para maiores de 16 anos."
+    },
+    "recomendacoes": [
+      "alice-in-borderland",
+      "the-devil-judge",
+      "the-8-show"
+    ]
+  },
+  {
+    "id": "shadows-of-the-ten-ninja",
+    "titulo": "Shadows of the Ten Ninja",
+    "titulo_original": "真田十勇士 SHADOWS OF THE TEN NINJA",
+    "titulo_br": "Os Dez Bravos de Sanada",
+    "tipo": "J-Drama",
+    "pais": "Japão",
+    "ano": 2026,
+    "episodios": 7,
+    "temporadas": 1,
+    "duracao": "46 min",
+    "status": "Finalizado",
+    "classificacao": "14",
+    "final": "Agridoce",
+    "plataformas": [
+      "Netflix",
+      "TV Asahi"
+    ],
+    "dublado": true,
+    "categorias": [
+      "Históricos",
+      "Ação"
+    ],
+    "tropos": [
+      "Ninjas",
+      "Lealdade",
+      "Companheirismo"
+    ],
+    "temas": [
+      "Guerra",
+      "Honra",
+      "Traição"
+    ],
+    "profissoes": [
+      "Ninja",
+      "Samurai"
+    ],
+    "elenco": [
+      "Hikaru Iwamoto",
+      "Taishi Nakagawa",
+      "Masanobu Ando",
+      "Rikka Ihara",
+      "Kairi Jo"
+    ],
+    "diretor": "Masaki Nishiura, Shoichi Hosaka",
+    "roteirista": "Yoshimitsu Sawamoto",
+    "adaptacao": "",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 7,
+      "mdl": 6.9,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 1,
+      "quimica": 4,
+      "emocao": 6,
+      "humor": 3,
+      "beijos": 0
+    },
+    "flags": {
+      "green": 6,
+      "red": 4
+    },
+    "triangulo_amoroso": false,
+    "perfil": {
+      "iniciante": false,
+      "dorameiro_veterano": true
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
+    "poster": "/kLwkV3rAHRjcYbPoxSJFL4N5NRw.jpg",
+    "trailer": "",
+    "sinopse": "Quatorze anos depois da batalha de Sekigahara, o guerreiro Yukimura Sanada vive confinado numa aldeia nas montanhas. Quando Ieyasu Tokugawa decide acabar com o clã Toyotomi, ele foge com a ajuda de Sasuke Sarutobi, um ninja de talento raro. Juntos, os dez bravos seguem para o Castelo de Osaka e para a batalha decisiva.",
+    "porque_assistir": "É uma aventura de ninjas e samurais em 7 episódios, gravada em Kyoto, com a lenda dos Dez Bravos de Sanada como base. Hikaru Iwamoto, do grupo Snow Man, faz as cenas de ação ao lado de Taishi Nakagawa. Está completa e dublada na Netflix.",
+    "curiosidades": [
+      "O protagonista, Hikaru Iwamoto, é o líder do grupo Snow Man.",
+      "A história mistura o cerco de Osaka, que aconteceu de verdade, com a lenda dos Dez Bravos.",
+      "Foi ao ar na TV Asahi entre 23 de outubro e 4 de dezembro de 2026.",
+      "O MyDramaList registra que parte do visual foi criada com inteligência artificial."
+    ],
+    "conteudo": {
+      "nivel": "violencia",
+      "aviso": "Batalhas com espadas e mortes de personagens queridos."
+    },
+    "recomendacoes": [
+      "last-samurai-standing",
+      "the-13-lords-of-the-shogun"
+    ]
+  },
+  {
+    "id": "love-with-a-case",
+    "titulo": "Love with a Case",
+    "titulo_original": "初恋の悪魔",
+    "titulo_br": "Equipe de Investigação",
+    "tipo": "J-Drama",
+    "pais": "Japão",
+    "ano": 2022,
+    "episodios": 10,
+    "temporadas": 1,
+    "duracao": "46 min",
+    "status": "Finalizado",
+    "classificacao": "14",
+    "final": "Agridoce",
+    "plataformas": [
+      "Netflix",
+      "NTV"
+    ],
+    "dublado": false,
+    "categorias": [
+      "Investigação",
+      "Comédia",
+      "Emocionantes"
+    ],
+    "tropos": [
+      "Amizade improvável",
+      "Primeiro amor",
+      "Slow Burn"
+    ],
+    "temas": [
+      "Amizade",
+      "Mistério",
+      "Segredos do passado"
+    ],
+    "profissoes": [
+      "Detetive",
+      "Policial",
+      "Contador"
+    ],
+    "elenco": [
+      "Kento Hayashi",
+      "Taiga Nakano",
+      "Mayu Matsuoka",
+      "Tasuku Emoto",
+      "Yui Sakuma"
+    ],
+    "diretor": "Nobuo Mizuta, Renpei Tsukamoto",
+    "roteirista": "Yuji Sakamoto",
+    "adaptacao": "",
+    "universo": "",
+    "avaliacao": {
+      "chatgpt": 8,
+      "mdl": 7.7,
+      "imdb": null
+    },
+    "sensacoes": {
+      "romance": 5,
+      "quimica": 6,
+      "emocao": 8,
+      "humor": 7,
+      "beijos": 1
+    },
+    "flags": {
+      "green": 7,
+      "red": 4
+    },
+    "triangulo_amoroso": true,
+    "perfil": {
+      "iniciante": false,
+      "dorameiro_veterano": true
+    },
+    "ost": [],
+    "premios": [],
+    "banner": "/dLSWlkTuogN9FB8CTq0Ld4ygDTr.jpg",
+    "poster": "/aKQ9M6BaTxkbxle6qcWZ66Ngv2o.jpg",
+    "trailer": "",
+    "sinopse": "Suzunosuke é um detetive suspenso, fascinado por crimes, que se junta a três colegas da polícia sem autorização para investigar: Haruhi, da administração, Sesuna, de outro setor, e Ruka, da contabilidade. Na sala de casa, os quatro montam maquetes e resolvem casos que ninguém pediu. Entre amizade e primeiro amor, eles chegam perto de uma verdade que envolve gente próxima.",
+    "porque_assistir": "O roteiro é de Yuji Sakamoto, o mesmo de Quartet, com diálogos engraçados e tristes na mesma cena. O quarteto principal é o grande trunfo, e Mayu Matsuoka brilha num papel duplo.",
+    "curiosidades": [
+      "Foi exibida pela NTV em 2022 e chegou à Netflix Brasil em 22 de dezembro de 2026.",
+      "O roteirista Yuji Sakamoto ganhou o prêmio de melhor roteiro em Cannes em 2023, com o filme Monster.",
+      "O título japonês, Hatsukoi no Akuma, quer dizer O Demônio do Primeiro Amor."
+    ],
+    "conteudo": {
+      "nivel": "sensivel",
+      "aviso": "Investiga assassinatos, inclusive de estudantes, e aborda trauma e identidade."
+    },
+    "recomendacoes": [
+      "quartet",
+      "miu404",
+      "unnatural"
+    ]
   }
 ]
