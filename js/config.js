@@ -26,6 +26,7 @@ export const PAISES_FORA = ["Tailândia"];
    Ids listados aqui ficam no banco, invisíveis no site. Mantido pela auditoria de conteúdo. */
 export const OCULTOS_LINHA_EDITORIAL = new Set([
   "a-killer-paradox",
+  "absolute-value-of-romance",
   "aema",
   "alice-in-borderland",
   "always-meet-again",
